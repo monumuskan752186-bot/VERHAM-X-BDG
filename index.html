@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BDG WITH VERHAM</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    background: rgba(255,255,255,0.05);
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    width: 90%;
+    max-width: 350px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+}
+
+h1 {
+    color: #00ffcc;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.logo {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #00ffcc;
+    margin-bottom: 15px;
+}
+
+.text {
+    color: #00ffcc;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.timer {
+    font-size: 35px;
+    color: #00eaff;
+    margin: 10px 0;
+}
+
+.live {
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: block;
+    text-decoration: none;
+    padding: 14px;
+    border-radius: 12px;
+    margin: 10px 0;
+    font-weight: bold;
+    color: white;
+}
+
+.join {
+    background: linear-gradient(90deg, #00ff99, #00ccff);
+}
+
+.vip {
+    background: linear-gradient(90deg, #7f00ff, #e100ff);
+}
+
+.footer {
+    color: #aaa;
+    margin-top: 15px;
+    font-size: 13px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <h1>BDG WITH VERHAM</h1>
+
+    <img src="https://i.ibb.co/ccrTg38v/photo.png" class="logo">
+
+    <div class="text">DAILY FREE GIFTCODE</div>
+
+    <div class="timer" id="countdown">00:05</div>
+
+    <div class="live">🔴 LIVE • 233 USERS</div>
+
+    <a href="https://t.me/+65UzKY4Ceo02ZjU1" class="btn join">JOIN NOW</a>
+
+    <a href="https://t.me/+65UzKY4Ceo02ZjU1" class="btn vip">VIP CHANNEL ACCESS</a>
+
+    <div class="footer">Secure • Fast • Official</div>
+</div>
+
+<script>
+let time = 5;
+let countdown = document.getElementById("countdown");
+
+setInterval(() => {
+    if(time > 0){
+        time--;
+        countdown.innerText = "00:0" + time;
+    }
+}, 1000);
+</script>
+
+</body>
+</html>
